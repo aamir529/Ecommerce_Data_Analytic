@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary Office lock files & OS files
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
+desktop.ini
